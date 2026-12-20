@@ -1,0 +1,10 @@
+{
+  "name": "swich-remit-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Swich Remit website and waitlist (static pages + one Vercel function, no build step)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}

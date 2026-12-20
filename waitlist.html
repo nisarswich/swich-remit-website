@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the waitlist | Swich Remit</title>
+<meta name="description" content="Get early access to Swich Remit: a USD account, UK and European IBANs and card checkout in your own name, with withdrawals to your bank in Pakistan.">
+<meta name="theme-color" content="#050814">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#000F42;--ink:#050814;--blue:#0138F0;--green:#27D67C;--ground:#F6F8FF;--line:#DCE1EE;--mute:#5B6275;--soft:#EEF3FF;--red:#B42318}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:#070707;font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{color:var(--navy)}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.hero{background:radial-gradient(60% 80% at 75% 110%,rgba(1,56,240,.55) 0%,rgba(0,15,66,0) 70%),radial-gradient(40% 60% at 15% 120%,rgba(39,214,124,.4) 0%,rgba(0,15,66,0) 70%),var(--ink);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 0}
+.nav a.back{color:#C9CEDC;font-size:15px;padding:12px 4px}
+.grid{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;padding:40px 0 0}
+.pitch{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:22px;padding-bottom:64px}
+.badge{align-self:flex-start;display:flex;gap:10px;align-items:center;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#C9CEDC}
+.badge b{background:var(--green);color:#04220F;border-radius:999px;padding:4px 10px;font-size:12px}
+h1{margin:0;font-size:56px;line-height:1.03;letter-spacing:-.035em;font-weight:600}
+h1 span{color:var(--green)}
+.lead{margin:0;font-size:19px;line-height:1.5;color:#C9CEDC;max-width:480px}
+.counter{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px 20px;align-self:flex-start}
+.counter strong{font-size:34px;letter-spacing:-.02em;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.counter span{font-size:14px;line-height:1.4;color:#C9CEDC}
+.perks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:15px;color:#E4E8F4}
+.perks li{display:flex;gap:10px;align-items:flex-start}
+.perks svg{flex:none;margin-top:2px}
+.card{flex:1 1 460px;min-width:0;background:#fff;color:#070707;border-radius:28px;box-shadow:0 30px 80px rgba(0,15,66,.25);padding:32px;margin-bottom:-120px;position:relative}
+.card h2{margin:0 0 6px;font-size:26px;letter-spacing:-.02em;color:var(--navy)}
+.sub{margin:0 0 22px;font-size:15px;color:var(--mute);line-height:1.5}
+.prog{height:4px;background:#E8EDFB;border-radius:4px;overflow:hidden;margin:0 0 22px}.prog i{display:block;height:100%;width:0;background:var(--blue);transition:width .3s}
+.fld{margin-bottom:18px}
+label.f,span.f{display:block;font-size:14px;font-weight:600;margin:0 0 6px;color:var(--navy)}
+.hint{font-weight:500;color:var(--mute);font-size:12px;margin-left:6px}
+.inp{width:100%;min-height:52px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:12px 14px;font-size:16px}
+.inp:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(1,56,240,.15)}
+select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235B6275' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg button,.chips button,.yn button{border:1px solid var(--line);background:#fff;border-radius:14px;min-height:44px;padding:8px 10px;font-size:14px;font-weight:600;cursor:pointer;color:var(--navy)}
+.seg button{min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.seg button span{font-size:12px;font-weight:500;color:var(--mute)}
+.seg button[aria-pressed=true],.chips button[aria-pressed=true],.yn button[aria-pressed=true]{border-color:var(--blue);background:var(--soft);color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border-radius:999px;min-height:40px;padding:6px 14px}
+.yn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:280px}
+.grp{border-top:1px solid #EEF1F8;padding-top:20px;margin-top:4px}
+.grp h4{margin:0 0 16px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.fld.bad>.f{color:var(--red)}.fld.bad .inp{border-color:var(--red)}.fld.bad .chips button,.fld.bad .yn button,.fld.bad .seg button{border-color:#F1B5AE}
+.err{color:var(--red);font-size:14px;margin:4px 0 14px;line-height:1.4}.err:empty{display:none}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:999px;padding:17px;font-weight:600;font-size:16px;cursor:pointer;background:var(--blue);color:#fff}
+.btn:hover{filter:brightness(1.08)}.btn[disabled]{opacity:.6;cursor:wait}
+.fine{font-size:12px;line-height:1.5;color:var(--mute);margin:14px 0 0;text-align:center}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.spin{width:18px;height:18px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite;display:none}.btn[disabled] .spin{display:block}
+@keyframes s{to{transform:rotate(360deg)}}
+.done{display:none;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:12px 0}
+.done .tick{width:84px;height:84px;border-radius:50%;background:#E6FAF0;display:flex;align-items:center;justify-content:center}
+.place{display:flex;gap:12px;width:100%;margin:6px 0}
+.place div{flex:1;background:var(--ground);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.place b{font-size:26px;color:var(--navy);font-variant-numeric:tabular-nums}.place span{font-size:13px;color:var(--mute)}
+.btn2{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:16px;font-weight:600;font-size:16px;cursor:pointer;background:#E8EDFB;color:var(--navy)}
+.spacer{height:160px}
+footer{border-top:1px solid #DCE1EE;padding:28px 0 40px;font-size:13px;line-height:1.6;color:var(--mute);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.snack{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--navy);color:#fff;border-radius:14px;padding:14px 18px;font-size:14px;transition:transform .25s,opacity .25s;z-index:10;opacity:0;visibility:hidden}.snack.on{transform:translateX(-50%) translateY(0);opacity:1;visibility:visible}
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  h1{font-size:40px}
+  .grid{padding-top:16px;gap:28px}
+  .pitch{padding-bottom:8px}
+  .card{padding:24px 20px;border-radius:24px;margin-bottom:-60px}
+  .spacer{height:100px}
+}
+@media (max-width:480px){
+  h1{font-size:34px}
+  .seg button{min-height:72px;font-size:13px}
+  .seg button span{font-size:11px}
+  .two{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="nav">
+      <a href="/" aria-label="Swich Remit home"><img src="/assets/logo-on-dark.svg" alt="Swich Remit" width="170" height="38" style="display:block;height:38px;width:auto"></a>
+      <a class="back" href="/">← Back to site</a>
+    </div>
+    <div class="grid">
+      <div class="pitch">
+        <div class="badge"><b>Early access</b>Launching first in Pakistan</div>
+        <h1>Join the waitlist.<br><span>Get paid globally</span> first.</h1>
+        <p class="lead">A USD account, UK and European IBANs and card checkout, all in your own name. Withdraw to your bank in Pakistan in one tap.</p>
+        <div class="counter" aria-live="polite"><strong id="count">1,825</strong><span>people already<br>on the waitlist</span></div>
+        <ul class="perks">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27D67C" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Early access before public launch</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27D67C" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Accounts set up for how you get paid</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27D67C" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Free virtual card for tools and subscriptions</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div id="step1">
+          <h2>Get early access</h2>
+          <p class="sub">Enter your email to join <b id="count2">1,825</b> people already on the waitlist.</p>
+          <form id="emailForm" novalidate>
+            <div class="fld" data-fld="email1"><label class="f" for="email1">Email</label><input class="inp" id="email1" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" maxlength="200" autofocus></div>
+            <p class="err" id="emailErr" role="alert"></p>
+            <button class="btn" type="submit">Join waitlist</button>
+            <p class="fine">Next, a short form so we can set up the right accounts for you.</p>
+          </form>
+        </div>
+        <form id="form" novalidate style="display:none">
+          <h2>Tell us about you</h2>
+          <p class="sub">So we can set up the right accounts for you at launch. Takes about two minutes.</p>
+          <div class="prog" aria-hidden="true"><i id="prog"></i></div>
+          <div class="two">
+            <div class="fld" data-fld="name"><label class="f" for="name">Full name</label><input class="inp" id="name" autocomplete="name" autocapitalize="words" placeholder="As on your CNIC" maxlength="120"></div>
+            <div class="fld" data-fld="email"><span class="f" style="display:flex;justify-content:space-between"><label for="email">Email</label><button type="button" id="changeEmail" style="background:none;border:0;padding:0;color:var(--blue);font-weight:600;font-size:13px;cursor:pointer">Change</button></span><input class="inp" id="email" type="email" readonly style="background:var(--soft);color:var(--mute)"></div>
+          </div>
+          <div class="fld" data-fld="city"><label class="f" for="city">City</label><select class="inp" id="city"></select></div>
+          <div class="fld" data-fld="type"><span class="f">I am a</span>
+            <div class="seg" id="ptype">
+              <button type="button" data-v="freelancer" aria-pressed="false">Freelancer<span>Upwork, Fiverr…</span></button>
+              <button type="button" data-v="remote" aria-pressed="false">Remote worker<span>Paid by employer</span></button>
+              <button type="button" data-v="business" aria-pressed="false">Business<span>Agency, company</span></button>
+            </div>
+          </div>
+          <div id="dyn"></div>
+          <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <p class="err" id="formErr" role="alert"></p>
+          <button class="btn" id="submit" type="submit"><span class="spin" aria-hidden="true"></span><span id="submitTxt">Submit and join waitlist</span></button>
+          <p class="fine">By joining you agree to be contacted about Swich Remit. We never share your details.</p>
+        </form>
+
+        <div class="done" id="done" aria-live="polite">
+          <div class="tick"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#0E9F56" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
+          <h2 id="doneHead">You're on the list</h2>
+          <p class="sub" id="doneSub" style="margin:0">We'll email you as soon as early access opens.</p>
+          <div class="place"><div><b id="myPos">#—</b><span>Your place</span></div><div><b id="doneCount">—</b><span>On the waitlist</span></div></div>
+          <button class="btn" id="share" type="button">Invite friends</button>
+          <a class="btn2" href="/">Back to the website</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="spacer"></div>
+<div class="wrap">
+  <footer>
+    <span style="max-width:720px">Swich Remit is a technology company, not a bank. Money transfer services are provided by Verito Remittance Ltd, a money services business registered in Canada. Accounts and card acceptance are provided through licensed banking partners.</span>
+    <span style="display:flex;gap:20px"><a href="/#terms">Terms</a><a href="/#privacy">Privacy</a><a href="/#contact">Contact</a></span>
+  </footer>
+</div>
+<div class="snack" id="snack" role="status"></div>
+
+<script src="/assets/waitlist-config.js"></script>
+<script>
+(function () {
+  const W = window.WAITLIST, $ = id => document.getElementById(id);
+  const API = '/api/waitlist';
+  const fmt = n => Number(n).toLocaleString('en-US');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+  let st = { name:'', email:'', city:'', type:'', vals:{} };
+  let snackT;
+  const snack = m => { const s = $('snack'); s.textContent = m; s.classList.add('on'); clearTimeout(snackT); snackT = setTimeout(() => s.classList.remove('on'), 3500); };
+
+  function animateTo(el, to, from) {
+    from = from == null ? Math.max(0, to - 40) : from;
+    const t0 = performance.now(), d = 900;
+    const step = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(Math.round(from + (to - from) * e)); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }
+  async function loadCount() {
+    try { const r = await fetch(API, { headers: { Accept: 'application/json' } }); if (!r.ok) return; const j = await r.json(); if (j.count) { animateTo($('count'), j.count); $('count2').textContent = fmt(j.count); } } catch (_) {}
+  }
+
+  /* ---------- Form (same fields and rules as the waitlist app) ---------- */
+  $('city').innerHTML = '<option value="">Select your city</option>' + W.CITIES.map(c => `<option>${esc(c)}</option>`).join('');
+  const opt = (arr, ph) => `<option value="">${ph}</option>` + arr.map(a => `<option>${esc(a)}</option>`).join('');
+  const sel = (k, arr, ph) => `<select class="inp" id="f-${k}" data-k="${k}">${opt(arr, ph)}</select>`;
+  const chips = (k, arr) => `<div class="chips" data-k="${k}">${arr.map(a => `<button type="button" data-v="${esc(a)}" aria-pressed="false">${esc(a)}</button>`).join('')}</div>`;
+  const yn = k => `<div class="yn" data-k="${k}"><button type="button" data-v="Yes" aria-pressed="false">Yes</button><button type="button" data-v="No" aria-pressed="false">No</button></div>`;
+  function fieldHTML(k, t) {
+    const ctl = {
+      platforms: chips('platforms', W.PLATFORMS) + `<input class="inp" id="f-platformsOther" data-k="platformsOther" placeholder="Which other platform?" maxlength="80" style="margin-top:8px;display:none">`,
+      fserv: chips('fserv', W.F_SERV), bserv: chips('bserv', W.B_SERV),
+      ntn: `<input class="inp" id="f-ntn" data-k="ntn" placeholder="e.g. 1234567-8" inputmode="numeric" maxlength="9">`,
+      amt: sel('amt', W.optionsFor('amt', t), 'Select a range (USD)'), txn: sel('txn', W.TXN, 'Select a range'), wdr: sel('wdr', W.WDR, 'Select a range'),
+      pseb: yn('pseb'), bank: sel('bank', W.BANKS, 'Select your bank'), regions: chips('regions', W.REG), vcard: yn('vcard')
+    }[k];
+    const hint = W.MULTI.includes(k) ? '<span class="hint">choose all that apply</span>' : '';
+    const lab = ['amt','txn','wdr','bank','ntn'].includes(k) ? `<label class="f" for="f-${k}">${W.LBL[k]}</label>` : `<span class="f">${W.LBL[k]}${hint}</span>`;
+    return `<div class="fld" data-fld="${k}">${lab}${ctl}</div>`;
+  }
+  function renderDyn() {
+    const t = st.type;
+    $('dyn').innerHTML = t ? `<div class="grp"><h4>${t === 'business' ? 'About your business' : t === 'remote' ? 'About your income' : 'About your freelancing'}</h4>${W.SET[t].map(k => fieldHTML(k, t)).join('')}</div>` : '';
+    $('dyn').querySelectorAll('select,input').forEach(el => { const v = st.vals[el.dataset.k]; if (v != null) el.value = v; });
+    $('dyn').querySelectorAll('.chips,.yn').forEach(g => { const v = st.vals[g.dataset.k]; g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', Array.isArray(v) ? v.includes(b.dataset.v) : v === b.dataset.v)); });
+    togOther(); prog();
+  }
+  const togOther = () => { const o = $('f-platformsOther'); if (o) o.style.display = (st.vals.platforms || []).includes('Other') ? 'block' : 'none'; };
+  document.querySelectorAll('#ptype button').forEach(b => b.addEventListener('click', () => {
+    // Amount ranges differ for businesses, so clear that answer when switching to or from Business
+    if (st.type && st.type !== b.dataset.v && (st.type === 'business' || b.dataset.v === 'business')) delete st.vals.amt;
+    st.type = b.dataset.v;
+    document.querySelectorAll('#ptype button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    renderDyn();
+  }));
+  $('name').addEventListener('input', e => { st.name = e.target.value; prog(); });
+  // Step 1: email, then the form
+  $('emailForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = $('email1').value.trim();
+    if (!W.emailOk(v)) { $('emailErr').textContent = 'Enter a valid email address.'; document.querySelector('[data-fld=email1]').classList.add('bad'); return; }
+    document.querySelector('[data-fld=email1]').classList.remove('bad'); $('emailErr').textContent = '';
+    st.email = v; $('email').value = v;
+    $('step1').style.display = 'none'; $('form').style.display = 'block'; prog();
+    $('name').focus();
+    document.querySelector('.card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('changeEmail').addEventListener('click', () => { $('form').style.display = 'none'; $('step1').style.display = 'block'; $('email1').focus(); });
+  $('city').addEventListener('change', e => { st.city = e.target.value; prog(); });
+  const onVal = e => { const k = e.target.dataset.k; if (k) { st.vals[k] = e.target.value; prog(); } };
+  $('dyn').addEventListener('input', onVal);
+  $('dyn').addEventListener('change', onVal);
+  $('dyn').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const g = b.parentElement, k = g.dataset.k; if (!k) return;
+    if (g.classList.contains('chips')) {
+      const a = new Set(st.vals[k] || []); a.has(b.dataset.v) ? a.delete(b.dataset.v) : a.add(b.dataset.v);
+      st.vals[k] = [...a]; b.setAttribute('aria-pressed', a.has(b.dataset.v)); togOther();
+    } else { st.vals[k] = b.dataset.v; g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+    prog();
+  });
+  const missing = () => W.check(st).missing;
+  function prog() { const total = 4 + (st.type ? W.SET[st.type].length : 6); $('prog').style.width = Math.round((total - missing().length) / total * 100) + '%'; }
+
+  function showErrors(m) {
+    document.querySelectorAll('[data-fld]').forEach(f => f.classList.toggle('bad', m.includes(f.dataset.fld)));
+    const filled = k => { const v = st.vals[k]; return v && String(v).trim(); };
+    let msg = `Please complete: ${m.map(k => W.LBL[k]).join(', ')}.`;
+    if (m.length === 1 && m[0] === 'email' && st.email.trim()) msg = 'Enter a valid email address.';
+    if (m.length === 1 && m[0] === 'ntn' && filled('ntn')) msg = 'Enter a valid NTN, for example 1234567-8.';
+    $('formErr').textContent = msg;
+    const f = document.querySelector(`[data-fld="${m[0]}"]`); if (f) f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  $('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const m = missing();
+    if (m.length) return showErrors(m);
+    document.querySelectorAll('[data-fld]').forEach(f => f.classList.remove('bad'));
+    $('formErr').textContent = '';
+    $('submit').disabled = true; $('submitTxt').textContent = 'Joining…';
+    try {
+      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...st, website: $('website').value }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 409 && j.already) return showDone({ already: true, count: j.count });
+      if (r.status === 422 && j.missing) { if (j.missing.includes('email')) { $('form').style.display = 'none'; $('step1').style.display = 'block'; $('emailErr').textContent = 'Enter a valid email address.'; } return showErrors(j.missing); }
+      if (!r.ok) throw new Error(j.error || 'Something went wrong. Please try again.');
+      showDone(j);
+    } catch (err) {
+      $('formErr').textContent = /fetch|network/i.test(err.message) ? 'No internet connection. Check your connection and try again.' : err.message;
+    } finally { $('submit').disabled = false; $('submitTxt').textContent = 'Submit and join waitlist'; }
+  });
+
+  function showDone(j) {
+    $('form').style.display = 'none'; $('step1').style.display = 'none'; $('done').style.display = 'flex';
+    if (j.already) { $('doneHead').textContent = "You're already on the list"; $('doneSub').textContent = 'This email is registered. We\u2019ll be in touch when early access opens.'; $('myPos').parentElement.style.display = 'none'; }
+    else { $('myPos').textContent = j.position ? '#' + fmt(j.position) : '#—'; }
+    if (j.count) { animateTo($('doneCount'), j.count, j.count - 1); $('count').textContent = fmt(j.count); $('count2').textContent = fmt(j.count); }
+    document.querySelector('.card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  $('share').addEventListener('click', async () => {
+    const text = 'I just joined the Swich Remit waitlist: get paid in USD, GBP and EUR and withdraw to PKR. Join here:';
+    const url = location.origin + '/waitlist';
+    try {
+      if (navigator.share) await navigator.share({ title: 'Swich Remit', text, url });
+      else { await navigator.clipboard.writeText(text + ' ' + url); snack('Invite link copied'); }
+    } catch (_) {}
+  });
+
+  loadCount();
+})();
+</script>
+</body>
+</html>
